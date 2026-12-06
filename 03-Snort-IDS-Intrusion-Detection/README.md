@@ -102,6 +102,23 @@ Attempted an SSH connection from the Metasploitable host (`172.16.0.181`) to the
 ### Scenario C: Packet Capture Forensic Verification (`tshark`)
 Inspected the captured binary log (`/var/log/snort/snort.log`) via `tshark -r snort.log`, confirming both the spoofed-source `[SYN]` flood packets hitting port `80` and the final `[RST]` packet (`172.16.0.181 -> 172.16.0.197:22 [RST]`) enforcing the IPS block.
 
+### 5.1 Visual Evidence & Packet Analysis
+
+#### Custom Snort Signatures (`local.rules`)
+![Custom Snort Rule 1 - ICMP](./01-snort-local-rules.png)
+
+![Custom Snort Rule 2 - SYN Flood](./01-snort-local-rules_2.png)
+
+![Custom Snort Rule 3 - SSH Reject](./01-snort-local-rules_3.png)
+
+#### Active IPS SSH Rejection (`SID 1000003`)
+![Snort IPS SSH Alert](./02-snort-ips-ssh-block.png)
+
+![SSH Connection Reset by Peer](./02-snort-ips-ssh-block_2.png)
+
+#### Forensic Packet Verification (`tshark -r snort.log`)
+![Tshark Packet Capture](./03-tshark-packet-capture.png)
+
 ---
 
 ## 6. MITRE ATT&CK® Mapping
