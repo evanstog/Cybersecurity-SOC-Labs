@@ -22,7 +22,7 @@ This repository documents my end-to-end Blue Team and SOC Tier 1/Tier 2 lab inve
 | :--- | :--- | :--- | :--- |
 | **01** | **[Malware Analysis & Threat Detection: Chinotto RAT](./01-Chinotto-RAT-Malware-Analysis)** | Static & Dynamic Malware Analysis, C2 Emulation, IOC Extraction, IDS Validation | Hybrid Analysis, pestudio, capa, REMnux, INetSim, Wireshark, Procmon, Suricata, MITRE ATT&CK |
 | **02** | **[SIEM Log Monitoring Home Lab](./02-Wazuh-SIEM-HomeLab)** | Centralized Log Collection, Endpoint Agent Deployment, Alert Triage | Wazuh SIEM/XDR, Windows 10, Ubuntu Linux |
-| **03** | **[Intrusion Detection & Prevention Lab](./03-Snort-IDS-Intrusion-Detection)** *(Coming Soon)* | Custom Snort Rule Engineering, SYN Flood & SSH Brute-Force Detection | Snort IDS/IPS, Parrot OS, Metasploit |
+| **03** | **[Intrusion Detection & Prevention Lab](./03-Snort-IDS-Intrusion-Detection)** | Custom Snort Rule Engineering, SYN Flood & SSH Brute-Force Detection | Snort IDS/IPS, Parrot OS, Metasploit |
 | **04** | **[DFIR Investigation: Case M57-Jean](./04-DFIR-M57-Jean-Investigation)** *(Coming Soon)* | Disk Forensics, Phishing Header Analysis, Timeline Reconstruction | Autopsy, FTK Imager |
 | **05** | **[Information Security Risk Assessment](./05-ISO27001-MAGERIT-Risk-Assessment)** *(Coming Soon)* | Asset Valuation (CIAAA), Threat Modeling, Risk Treatment Plan | MAGERIT, PILAR, ISO/IEC 27001 & 27002 |
 
