@@ -67,6 +67,17 @@ Analysis of Windows Registry artifacts (`WINDOWS\system32\config\system`) via Au
 | **2008-07-20 04:28:00** | `outlook.pst` / OLE Metadata | Jean opens, saves `m57biz.xls`, and emails it to the spoofed recipient (`RE: Please send me the information now`) |
 | **2008-07-20 04:28:03** | NTFS File System | `m57biz.xls` attachment artifact written to disk (`MACB` timestamps aligned) |
 
+### 4.1 Visual Forensic Artifacts
+
+#### FTK Imager Bit-Stream Hash Verification
+![FTK Imager Hash Verification](./01-ftk-imager-hash-verify.png)
+
+#### Spoofed Email Header Analysis (`Return-Path` Mismatch)
+![Autopsy Spoofed Email Headers](./02-autopsy-spoofed-headers.png)
+
+#### Windows `SYSTEM` Hive USB Device Artifact
+![Autopsy USB Registry Artifact](./03-autopsy-usb-registry-artifact.png)
+
 ---
 
 ## 5. SOC & Incident Response Remediation Recommendations
