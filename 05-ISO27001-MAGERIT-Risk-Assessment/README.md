@@ -55,3 +55,16 @@ To reduce residual risk within TrustBank's risk appetite, safeguards were priori
 2. **People Controls (`Clause 6`):** Background screening (`6.1`), security awareness education and training (`6.3`), remote working security (`6.7`), and security event reporting (`6.8`).
 3. **Physical Controls (`Clause 7`):** Physical security perimeters (`7.1`), physical entry controls (`7.2`), physical security monitoring (`7.4`), and clear desk/clear screen policies (`7.7`).
 4. **Technological Controls (`Clause 8`):** Privileged access rights (`8.2`), secure authentication (`8.5`), malware protection (`8.7`), technical vulnerability management (`8.8`), data masking (`8.11`), Data Leakage Prevention (`8.12`), logging (`8.15`), monitoring activities (`8.16`), network segregation (`8.22`), and cryptography (`8.24`).
+
+---
+
+## 5. Visual Risk Assessment Artifacts (PILAR)
+
+#### Asset Criticality Valuation Matrix
+![PILAR Asset Valuation](./01-pilar-asset-valuation.png)
+
+#### Prioritized Safeguards & Risk Treatment Scoring
+![PILAR Safeguards Priority](./02-pilar-safeguards-priority.png)
+
+#### ISO/IEC 27002:2022 Technological Controls Mapping
+![ISO 27002 Controls Mapping](./03-iso27002-controls-mapping.png)
