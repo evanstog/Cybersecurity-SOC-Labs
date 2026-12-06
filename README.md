@@ -2,7 +2,7 @@
 
 Welcome to my Cybersecurity hands-on lab repository. I am an **Informatics Engineering graduate** and **MSc Cyber Security candidate (University of Essex)** with practical experience in IT endpoint troubleshooting, SIEM log monitoring, network intrusion detection, malware analysis, and digital forensics.
 
-This repository documents my end-to-end Blue Team and SOC Tier 1/Tier 2 lab investigations, including methodology, Indicators of Compromise (IOCs), detection rules, and remediation strategies.
+This repository documents my end-to-end Blue Team and SOC Tier 1 lab investigations, including methodology, Indicators of Compromise (IOCs), detection rules, and remediation strategies.
 
 ---
 
